@@ -1,0 +1,134 @@
+name | code | category | risk | MER% | 5y %/yr | 10y %/yr | worst calendar year % | min initial $ | page id
+BMO Aggregate Bond ETF Fund | BMO70322 | fixed-income | low | 0.63 | - | - | 1.9 | 500 | aggregate-bond-etf-fund
+BMO Ascent Balanced Portfolio | BMO70274 | portfolio | low-med | 1.58 | 5.9 | - | -11.7 | 75000 | ascent-balanced-portfolio
+BMO Ascent Conservative Portfolio | BMO70273 | portfolio | low-med | 1.58 | 3.6 | - | -12.0 | 75000 | ascent-conservative-portfolio
+BMO Ascent Equity Growth Portfolio | BMO70276 | portfolio | low-med | 1.58 | 10.7 | - | -11.3 | 75000 | ascent-equity-growth-portfolio
+BMO Ascent Growth Portfolio | BMO70275 | portfolio | low-med | 1.58 | 8.8 | - | -11.2 | 75000 | ascent-growth-portfolio
+BMO Ascent Income Portfolio | BMO70272 | portfolio | low-med | 1.62 | 1.8 | - | -12.3 | 75000 | ascent-income-portfolio
+BMO Asian Growth and Income Fund | BMO70154 | global-equity | medium | 2.31 | 3.3 | 4.1 | -14.2 | 500 | asian-growth-and-income-fund
+BMO Asset Allocation Fund | BMO70145 | balanced | low-med | 1.8 | 6.7 | 5.9 | -11.7 | 500 | asset-allocation-fund
+BMO Balanced ETF Portfolio | BMO70703 | portfolio | low-med | 1.72 | 5.8 | 6.0 | -11.5 | 500 | balanced-etf-portfolio
+BMO Brookfield Global Real Estate Tech Fund | BMO70113 | sector | medium | 2.03 | - | - | -0.5 | 500 | brookfield-global-real-estate-tech-fund
+BMO Brookfield Global Renewables Infrastructure Fund | BMO70114 | sector | medium | 2.03 | - | - | -7.2 | 500 | brookfield-global-renewables-infrastructure-fund
+BMO Canadian Bank Income ETF Fund | BMO70393 | fixed-income | low | - | - | - | - | 500 | canadian-bank-income-etf-fund
+BMO Canadian Banks ETF Fund | BMO70262 | sector | medium | 1.38 | - | - | 9.5 | 500 | canadian-banks-etf-fund
+BMO Canadian Equity ETF Fund | BMO70144 | canadian-equity | medium | 0.61 | 15.1 | 11.6 | -9.6 | 500 | canadian-equity-etf-fund
+BMO Canadian Equity Fund | BMO70135 | canadian-equity | medium | 1.83 | 13.7 | 9.4 | -11.8 | 500 | canadian-equity-fund
+BMO Canadian Income & Growth Fund | BMO70163 | balanced | low-med | 1.72 | - | - | 8.6 | 500 | canadian-income-growth-fund
+BMO Canadian Small Cap Equity Fund | BMO70136 | canadian-equity | med-high | 2.06 | 6.7 | 7.5 | -20.9 | 500 | canadian-small-cap-equity-fund
+BMO Canadian Smart Alpha Equity Fund | BMO70155 | canadian-equity | medium | 1.8 | 12.0 | 8.7 | -11.9 | 500 | canadian-smart-alpha-equity-fund
+BMO Canadian Stock Selection Fund | BMO70739 | canadian-equity | medium | 1.89 | 10.3 | 9.6 | -9.7 | 500 | canadian-stock-selection-fund
+BMO Clean Energy ETF Fund | BMO70119 | sector | high | 0.96 | - | - | -21.7 | 500 | clean-energy-etf-fund
+BMO Conservative ETF Portfolio | BMO70702 | portfolio | low-med | 1.67 | 3.2 | 4.0 | -12.0 | 500 | conservative-etf-portfolio
+BMO Core Bond Fund | BMO70160 | fixed-income | low | 1.05 | -1.1 | 1.1 | -13.1 | 500 | core-bond-fund
+BMO Core Plus Bond Fund | BMO70159 | fixed-income | low | 1.11 | -1.3 | 1.0 | -13.2 | 500 | core-plus-bond-fund
+BMO Corporate Bond ETF Fund | BMO70323 | fixed-income | low | 0.74 | - | - | 3.5 | 500 | corporate-bond-etf-fund
+BMO Covered Call Canada High Dividend ETF Fund | BMO70127 | canadian-equity | medium | 1.63 | 11.2 | - | -8.0 | 500 | covered-call-canada-high-dividend-etf-fund
+BMO Covered Call Canadian Banks ETF Fund | BMO70765 | sector | medium | 1.61 | 13.7 | - | -12.0 | 500 | covered-call-canadian-banks-etf-fund
+BMO Covered Call Energy ETF Fund | BMO70330 | sector | high | 1.85 | - | - | 5.2 | 500 | covered-call-energy-etf-fund
+BMO Covered Call Europe High Dividend ETF Fund | BMO70767 | global-equity | medium | 1.68 | 9.7 | - | -9.6 | 500 | covered-call-europe-high-dividend-etf-fund
+BMO Covered Call U.S. High Dividend ETF Fund | BMO70766 | us-equity | medium | 1.63 | 9.4 | - | -1.2 | 500 | covered-call-u-s-high-dividend-etf-fund
+BMO Covered Call Utilities ETF Fund | BMO70331 | sector | medium | 1.81 | - | - | 9.3 | 500 | covered-call-utilities-etf-fund
+BMO Crossover Bond Fund | BMO70161 | fixed-income | low | 1.23 | 0.9 | - | -10.5 | 500 | crossover-bond-fund
+BMO Diversified Income Portfolio | BMO70149 | portfolio | low-med | 1.72 | 6.0 | 5.5 | -10.5 | 500 | diversified-income-portfolio
+BMO Dividend Fund | BMO70146 | canadian-equity | medium | 1.8 | 10.7 | 9.1 | -9.0 | 500 | dividend-fund
+BMO Emerging Markets Bond Fund | BMO70158 | fixed-income | low-med | 1.83 | -0.7 | 2.4 | -18.0 | 500 | emerging-markets-bond-fund
+BMO Emerging Markets Fund | BMO70718 | global-equity | medium | 2.21 | -0.3 | 3.2 | -20.3 | 500 | emerging-markets-fund
+BMO Equity Growth ETF Portfolio | BMO70705 | portfolio | low-med | 1.77 | 10.4 | 9.1 | -10.5 | 500 | equity-growth-etf-portfolio
+BMO European Fund | BMO70719 | global-equity | medium | 2.14 | 8.7 | 6.4 | -14.7 | 500 | european-fund
+BMO Fixed Income ETF Portfolio | BMO70700 | portfolio | low | 1 | -0.8 | 1.0 | -12.9 | 500 | fixed-income-etf-portfolio
+BMO Global Climate Transition Fund | BMO70333 | sector | medium | 1.92 | - | - | 16.2 | 500 | global-climate-transition-fund
+BMO Global Dividend Fund | BMO70725 | global-equity | low-med | 2.15 | 11.2 | 7.9 | -10.2 | 500 | global-dividend-fund
+BMO Global Dividend Opportunities Fund | BMO70334 | global-equity | medium | 1.93 | 13.5 | 8.8 | -10.6 | 500 | global-dividend-opportunities-fund
+BMO Global Energy Fund | BMO70325 | sector | high | 2.2 | 16.7 | 5.9 | -32.3 | 500 | global-energy-fund
+BMO Global Enhanced Income Fund | BMO70166 | global-equity | medium | 1.79 | - | - | 9.8 | 500 | global-enhanced-income-fund
+BMO Global Equity Fund | BMO70743 | global-equity | medium | 1.93 | 14.0 | 9.7 | -10.4 | 500 | global-equity-fund
+BMO Global Health Care Fund | BMO70335 | sector | medium | 2 | - | - | 10.5 | 500 | global-health-care-fund
+BMO Global Income & Growth Fund | BMO70165 | balanced | low-med | 1.83 | - | - | 11.2 | 500 | global-income-growth-fund
+BMO Global Infrastructure Fund | BMO70150 | sector | medium | 2.23 | 10.2 | 7.3 | -4.6 | 500 | global-infrastructure-fund
+BMO Global Innovators Fund | BMO70164 | global-equity | medium | 1.99 | - | - | 18.7 | 500 | global-innovators-fund
+BMO Global Low Volatility ETF Fund | BMO70326 | global-equity | low-med | 1.66 | 5.4 | 4.9 | -6.9 | 500 | global-low-volatility-etf-fund
+BMO Global Monthly Income Fund | BMO70728 | balanced | low-med | 2.48 | 7.7 | 5.6 | -12.0 | 500 | global-monthly-income-fund
+BMO Global Quality ETF Fund | BMO70263 | global-equity | medium | 1.62 | - | - | 11.0 | 500 | global-quality-etf-fund
+BMO Global REIT Fund | BMO70336 | sector | medium | 2.09 | - | - | -1.1 | 500 | global-reit-fund
+BMO Global Small Cap Fund | BMO70151 | global-equity | medium | 2.21 | -0.4 | 2.5 | -17.9 | 500 | global-small-cap-fund
+BMO Global Strategic Bond Fund | BMO70736 | fixed-income | low-med | 1.64 | 0.2 | 2.7 | -16.7 | 500 | global-strategic-bond-fund
+BMO Gold Bullion ETF Fund | BMO70379 | sector | medium | 1.36 | - | - | - | 500 | gold-bullion-etf-fund
+BMO Greater China Fund | BMO70327 | global-equity | med-high | 2.21 | -1.1 | 5.6 | -18.2 | 500 | greater-china-fund
+BMO Growth ETF Portfolio | BMO70704 | portfolio | low-med | 1.72 | 8.5 | 7.7 | -11.0 | 500 | growth-etf-portfolio
+BMO Growth Opportunities Fund | BMO70742 | global-equity | medium | 1.95 | 9.0 | 9.3 | -18.8 | 500 | growth-opportunities-fund
+BMO Income ETF Portfolio | BMO70701 | portfolio | low | 1.66 | 1.6 | 2.8 | -12.4 | 500 | income-etf-portfolio
+BMO Inflation Opportunities Fund | BMO70342 | balanced | low-med | 2.09 | - | - | 5.8 | 500 | inflation-opportunities-fund
+BMO International Equity ETF Fund | BMO70727 | global-equity | medium | 0.78 | 11.5 | 8.6 | -10.7 | 500 | international-equity-etf-fund
+BMO International Value Fund | BMO70732 | global-equity | low-med | 2.27 | 7.6 | 5.4 | -4.5 | 500 | international-value-fund
+BMO Japan Fund | BMO70240 | global-equity | medium | 2.03 | 5.7 | - | -15.1 | 500 | japan-fund
+BMO Low Volatility Canadian Equity ETF Fund | BMO70772 | canadian-equity | low-med | 1.42 | 12.9 | - | -1.4 | 500 | low-volatility-canadian-equity-etf-fund
+BMO Low Volatility U.S. Equity ETF Fund | BMO70109 | us-equity | low-med | 1.4 | 8.9 | - | -4.2 | 500 | low-volatility-u-s-equity-etf-fund
+BMO Managed Balanced Portfolio | BMO70476 | portfolio | low-med | 1.89 | 4.5 | 5.0 | -14.3 | 500 | managed-balanced-portfolio
+BMO Managed Conservative Portfolio | BMO70332 | portfolio | low-med | 1.91 | - | - | 7.7 | 500 | managed-conservative-portfolio
+BMO Managed Equity Growth Portfolio | BMO70478 | portfolio | medium | 1.89 | 8.7 | 8.1 | -14.0 | 500 | managed-equity-growth-portfolio
+BMO Managed Growth Portfolio | BMO70477 | portfolio | low-med | 1.89 | 6.7 | 6.7 | -14.2 | 500 | managed-growth-portfolio
+BMO Managed Income Portfolio | BMO70475 | portfolio | low | 1.92 | 0.8 | 2.2 | -14.0 | 500 | managed-income-portfolio
+BMO Market+ International Equity Fund | BMO70239 | global-equity | medium | 2.2 | 10.1 | - | -13.8 | 500 | market-international-equity-fund
+BMO Money Market Fund | BMO70142 | money-market | low | 0.35 | 2.5 | 1.4 | 0.1 | 500 | money-market-fund
+BMO Monthly High Income Fund II | BMO70156 | canadian-equity | medium | 1.81 | 14.0 | 8.6 | -12.0 | 500 | monthly-high-income-fund-ii
+BMO Monthly Income Fund | BMO70148 | balanced | low-med | 1.57 | 6.2 | 5.9 | -9.2 | 500 | monthly-income-fund
+BMO Mortgage and Short-Term Income Fund | BMO70141 | fixed-income | low | 1 | 1.2 | 1.1 | -5.0 | 500 | mortgage-and-short-term-income-fund
+BMO Multi-Factor Equity Fund | BMO70215 | us-equity | medium | 1.84 | 15.3 | - | -12.6 | 500 | multi-factor-equity-fund
+BMO Nasdaq 100 Equity ETF Fund | BMO70120 | us-equity | med-high | 0.92 | - | - | -28.3 | 500 | nasdaq-100-equity-etf-fund
+BMO North American Dividend Fund | BMO70721 | us-equity | medium | 1.98 | 11.3 | 8.2 | -5.4 | 500 | north-american-dividend-fund
+BMO Precious Metals Fund | BMO70147 | sector | high | 2.23 | 21.4 | 19.6 | -11.5 | 500 | precious-metals-fund
+BMO Premium Yield ETF Fund | BMO70324 | us-equity | low-med | 1.86 | - | - | 4.1 | 500 | premium-yield-etf-fund
+BMO Resource Fund | BMO70137 | sector | med-high | 2.2 | 15.6 | 12.0 | -12.3 | 500 | resource-fund
+BMO Retirement Balanced Portfolio | BMO70225 | portfolio | low-med | 1.83 | 4.2 | 4.4 | -10.5 | 500 | retirement-balanced-portfolio
+BMO Retirement Conservative Portfolio | BMO70224 | portfolio | low | 1.78 | 2.4 | 3.2 | -10.8 | 500 | retirement-conservative-portfolio
+BMO Retirement Income Portfolio | BMO70223 | portfolio | low | 1.73 | 1.2 | 2.2 | -10.9 | 500 | retirement-income-portfolio
+BMO SIA Focused Canadian Equity Fund | BMO70257 | canadian-equity | medium | 1.95 | 7.9 | - | -5.5 | 500 | sia-focused-canadian-equity-fund
+BMO SIA Focused North American Equity Fund | BMO70258 | us-equity | medium | 1.9 | 12.4 | - | -4.1 | 500 | sia-focused-north-american-equity-fund
+BMO SelectTrust Balanced Portfolio | BMO70474 | portfolio | low-med | 2.39 | 5.7 | 5.2 | -13.4 | 500 | selecttrust-balanced-portfolio
+BMO SelectTrust Conservative Portfolio | BMO70473 | portfolio | low-med | 2.29 | 2.9 | 3.5 | -13.5 | 500 | selecttrust-conservative-portfolio
+BMO SelectTrust Equity Growth Portfolio | BMO70485 | portfolio | medium | 2.61 | 10.6 | 8.3 | -12.6 | 500 | selecttrust-equity-growth-portfolio
+BMO SelectTrust Fixed Income Portfolio | BMO70471 | portfolio | low | 1.63 | -1.6 | 0.0 | -14.1 | 500 | selecttrust-fixed-income-portfolio
+BMO SelectTrust Growth Portfolio | BMO70484 | portfolio | low-med | 2.5 | 8.3 | 6.9 | -13.3 | 500 | selecttrust-growth-portfolio
+BMO SelectTrust Income Portfolio | BMO70472 | portfolio | low | 2.22 | 1.2 | 2.3 | -13.7 | 500 | selecttrust-income-portfolio
+BMO Strategic Equity Yield Fund | BMO70290 | balanced | low-med | 1.63 | - | - | 6.0 | 500 | strategic-equity-yield-fund
+BMO Strategic Fixed Income Yield Fund | BMO70341 | fixed-income | low | 1.15 | - | - | 7.5 | 500 | strategic-fixed-income-yield-fund
+BMO Sustainable Balanced Portfolio | BMO70105 | portfolio | low-med | 1.85 | 4.8 | - | -15.4 | 500 | sustainable-balanced-portfolio
+BMO Sustainable Bond Fund | BMO70118 | fixed-income | low | 1.07 | - | - | -13.0 | 500 | sustainable-bond-fund
+BMO Sustainable Conservative Portfolio | BMO70103 | portfolio | low-med | 1.98 | 2.5 | - | -14.8 | 500 | sustainable-conservative-portfolio
+BMO Sustainable Equity Growth Portfolio | BMO70337 | portfolio | medium | 2.01 | - | - | 16.3 | 500 | sustainable-equity-growth-portfolio
+BMO Sustainable Global Balanced Fund | BMO70218 | balanced | low-med | 1.99 | 2.5 | 4.0 | -16.6 | 500 | sustainable-global-balanced-fund
+BMO Sustainable Global Multi-Sector Bond Fund | BMO70162 | fixed-income | low | 1.25 | 1.3 | - | -10.1 | 500 | sustainable-global-multi-sector-bond-fund
+BMO Sustainable Growth Portfolio | BMO70107 | portfolio | low-med | 1.88 | 7.1 | - | -15.9 | 500 | sustainable-growth-portfolio
+BMO Sustainable Income Portfolio | BMO70101 | portfolio | low-med | 1.98 | 0.9 | - | -14.9 | 500 | sustainable-income-portfolio
+BMO Sustainable Opportunities Canadian Equity Fund | BMO70111 | canadian-equity | medium | 1.78 | 8.1 | - | -18.5 | 500 | sustainable-opportunities-canadian-equity-fund
+BMO Sustainable Opportunities Global Equity Fund | BMO70764 | global-equity | medium | 1.8 | 5.5 | - | -19.5 | 500 | sustainable-opportunities-global-equity-fund
+BMO Tactical Balanced ETF Fund | BMO70222 | balanced | low-med | 1.78 | 4.5 | 3.5 | -5.6 | 500 | tactical-balanced-etf-fund
+BMO Tactical Dividend ETF Fund | BMO70734 | global-equity | low-med | 1.86 | 4.4 | 3.4 | -10.8 | 500 | tactical-dividend-etf-fund
+BMO Tactical Global Asset Allocation ETF Fund | BMO70763 | balanced | low-med | 1.72 | 5.8 | - | -9.8 | 500 | tactical-global-asset-allocation-etf-fund
+BMO Tactical Global Equity ETF Fund | BMO70217 | global-equity | low-med | 1.9 | 8.1 | 6.5 | -8.7 | 500 | tactical-global-equity-etf-fund
+BMO Tactical Global Growth ETF Fund | BMO70762 | global-equity | low-med | 1.76 | 6.1 | - | -3.1 | 500 | tactical-global-growth-etf-fund
+BMO Target Education 2030 Portfolio | BMO70170 | portfolio | low-med | 1.56 | 4.6 | 5.3 | -10.4 | 500 | target-education-2030-portfolio
+BMO Target Education 2035 Portfolio | BMO70171 | portfolio | low-med | 1.56 | 7.5 | 6.9 | -10.0 | 500 | target-education-2035-portfolio
+BMO Target Education 2040 Portfolio | BMO70100 | portfolio | low-med | 1.49 | 9.2 | - | -9.9 | 500 | target-education-2040-portfolio
+BMO Target Education 2045 Portfolio | BMO70381 | portfolio | low-med | 1.58 | - | - | - | 500 | target-education-2045-portfolio
+BMO Target Education Income Portfolio | BMO70167 | portfolio | low | 0.83 | 2.0 | 1.7 | -0.8 | 500 | target-education-income-portfolio
+BMO USD Balanced ETF Portfolio | BMO70812 | portfolio | low-med | 1.56 | 5.8 | - | -16.7 | 500 | usd-balanced-etf-portfolio
+BMO USD Conservative ETF Portfolio | BMO70814 | portfolio | low-med | 1.7 | 3.2 | - | -15.4 | 500 | usd-conservative-etf-portfolio
+BMO USD Income ETF Portfolio | BMO70816 | portfolio | low-med | 1.69 | 1.5 | - | -15.0 | 500 | usd-income-etf-portfolio
+BMO U.S. All Cap Equity Fund | BMO70115 | us-equity | medium | 1.9 | - | - | -18.1 | 500 | u-s-all-cap-equity-fund
+BMO U.S. Corporate Bond Fund | BMO70129 | fixed-income | low-med | 1.02 | - | - | 0.6 | 500 | u-s-corporate-bond-fund
+BMO U.S. Dividend Fund | BMO70219 | us-equity | medium | 1.93 | 13.7 | 11.0 | -2.8 | 500 | u-s-dividend-fund
+BMO U.S. Dollar Balanced Fund | BMO70808 | balanced | low-med | 1.88 | 5.8 | 6.7 | -17.9 | 500 | u-s-dollar-balanced-fund
+BMO U.S. Dollar Dividend Fund | BMO70807 | us-equity | medium | 1.93 | 12.7 | 10.8 | -7.8 | 500 | u-s-dollar-dividend-fund
+BMO U.S. Dollar Equity Index Fund | BMO70803 | us-equity | medium | 0.98 | 13.0 | 13.3 | -19.1 | 500 | u-s-dollar-equity-index-fund
+BMO U.S. Dollar Money Market Fund | BMO70801 | money-market | low | 0.7 | 2.8 | 1.7 | 0.1 | 500 | u-s-dollar-money-market-fund
+BMO U.S. Dollar Monthly Income Fund | BMO70804 | balanced | low-med | 1.88 | 4.7 | 5.2 | -13.7 | 500 | u-s-dollar-monthly-income-fund
+BMO U.S. Equity ETF Fund | BMO70722 | us-equity | medium | 0.64 | 11.9 | 12.2 | -20.1 | 500 | u-s-equity-etf-fund
+BMO U.S. Equity Fund | BMO70723 | us-equity | medium | 1.93 | 13.9 | 10.8 | -14.9 | 500 | u-s-equity-fund
+BMO U.S. Equity Plus Fund | BMO70744 | us-equity | medium | 1.93 | 15.5 | 13.0 | -15.9 | 500 | u-s-equity-plus-fund
+BMO U.S. High Yield Bond Fund | BMO70737 | fixed-income | medium | 1.58 | 2.1 | 3.1 | -11.0 | 500 | u-s-high-yield-bond-fund
+BMO U.S. Small Cap Fund | BMO70214 | us-equity | med-high | 2 | 14.3 | - | -7.6 | 500 | u-s-small-cap-fund
+BMO Ultra Short-Term Bond ETF Fund | BMO70338 | fixed-income | low | 0.72 | - | - | 2.5 | 500 | ultra-short-term-bond-etf-fund
+BMO Women in Leadership Fund | BMO70757 | global-equity | medium | 1.43 | 9.7 | - | -18.1 | 500 | women-in-leadership-fund
+BMO World Bond Fund | BMO70716 | fixed-income | low | 1.38 | -1.5 | 0.2 | -10.9 | 500 | world-bond-fund
